@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Periodic Table of Elements</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+    padding:20px;
+}
+
+.container{
+    max-width:1600px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+}
+
+h1{
+    text-align:center;
+    color:#2c3e50;
+    margin-bottom:25px;
+    font-size:45px;
+}
+
+.periodic-table{
+    display:grid;
+    grid-template-columns:repeat(18,1fr);
+    gap:4px;
+}
+
+.element{
+    aspect-ratio:1;
+    border:2px solid #333;
+    border-radius:8px;
+    padding:8px 4px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    font-weight:500;
+}
+
+.atomic-number{
+    font-size:15px;
+    position:absolute;
+    top:3px;
+    left:5px;
+    font-weight:bold;
+}
+
+.symbol{
+    font-size:25px;
+    font-weight:bold;
+}
+
+.name{
+    font-size:10px;
+    text-align:center;
+}
+
+.empty{
+    border:none;
+    background:transparent;
+}
+
+/* Categories */
+.alkali{background:linear-gradient(135deg,#ff6b6b,#ee5a6f);color:white;}
+.alkaline{background:linear-gradient(135deg,#feca57,#ff9ff3);color:#333;}
+.lanthanide{background:linear-gradient(135deg,#48dbfb,#0abde3);color:white;}
+.actinide{background:linear-gradient(135deg,#f368e0,#ee5a6f);color:white;}
+.transition{background:linear-gradient(135deg,#ffa502,#ff6348);color:white;}
+.post-transition{background:linear-gradient(135deg,#26de81,#20bf6b);color:white;}
+.metalloid{background:linear-gradient(135deg,#a29bfe,#6c5ce7);color:white;}
+.nonmetal{background:linear-gradient(135deg,#fd79a8,#fdcb6e);color:#333;}
+.halogen{background:linear-gradient(135deg,#00b894,#00cec9);color:white;}
+.noble{background:linear-gradient(135deg,#a29bfe,#74b9ff);color:white;}
+.unknown{background:linear-gradient(135deg,#dfe6e9,#b2bec3);color:#333;}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Periodic Table of Elements</h1>
+
+<div class="periodic-table">
+
+<!-- Row 1 -->
+<div class="element nonmetal"><span class="atomic-number">1</span><div class="symbol">H</div><div class="name">Hydrogen</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="element noble"><span class="atomic-number">2</span><div class="symbol">He</div><div class="name">Helium</div></div>
+
+<!-- Row 2 -->
+<div class="element alkali"><span class="atomic-number">3</span><div class="symbol">Li</div><div class="name">Lithium</div></div>
+<div class="element alkaline"><span class="atomic-number">4</span><div class="symbol">Be</div><div class="name">Beryllium</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="empty"></div><div class="empty"></div>
+<div class="element metalloid"><span class="atomic-number">5</span><div class="symbol">B</div><div class="name">Boron</div></div>
+<div class="element nonmetal"><span class="atomic-number">6</span><div class="symbol">C</div><div class="name">Carbon</div></div>
+<div class="element nonmetal"><span class="atomic-number">7</span><div class="symbol">N</div><div class="name">Nitrogen</div></div>
+<div class="element nonmetal"><span class="atomic-number">8</span><div class="symbol">O</div><div class="name">Oxygen</div></div>
+<div class="element halogen"><span class="atomic-number">9</span><div class="symbol">F</div><div class="name">Fluorine</div></div>
+<div class="element noble"><span class="atomic-number">10</span><div class="symbol">Ne</div><div class="name">Neon</div></div>
+
+<!-- Row 3 -->
+<div class="element alkali"><span class="atomic-number">11</span><div class="symbol">Na</div><div class="name">Sodium</div></div>
+<div class="element alkaline"><span class="atomic-number">12</span><div class="symbol">Mg</div><div class="name">Magnesium</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="empty"></div><div class="empty"></div>
+<div class="element post-transition"><span class="atomic-number">13</span><div class="symbol">Al</div><div class="name">Aluminum</div></div>
+<div class="element metalloid"><span class="atomic-number">14</span><div class="symbol">Si</div><div class="name">Silicon</div></div>
+<div class="element nonmetal"><span class="atomic-number">15</span><div class="symbol">P</div><div class="name">Phosphorus</div></div>
+<div class="element nonmetal"><span class="atomic-number">16</span><div class="symbol">S</div><div class="name">Sulfur</div></div>
+<div class="element halogen"><span class="atomic-number">17</span><div class="symbol">Cl</div><div class="name">Chlorine</div></div>
+<div class="element noble"><span class="atomic-number">18</span><div class="symbol">Ar</div><div class="name">Argon</div></div>
+
+<!-- Row 4 -->
+<div class="element alkali"><span class="atomic-number">19</span><div class="symbol">K</div><div class="name">Potassium</div></div>
+<div class="element alkaline"><span class="atomic-number">20</span><div class="symbol">Ca</div><div class="name">Calcium</div></div>
+<div class="element transition"><span class="atomic-number">21</span><div class="symbol">Sc</div><div class="name">Scandium</div></div>
+<div class="element transition"><span class="atomic-number">22</span><div class="symbol">Ti</div><div class="name">Titanium</div></div>
+<div class="element transition"><span class="atomic-number">23</span><div class="symbol">V</div><div class="name">Vanadium</div></div>
+<div class="element transition"><span class="atomic-number">24</span><div class="symbol">Cr</div><div class="name">Chromium</div></div>
+<div class="element transition"><span class="atomic-number">25</span><div class="symbol">Mn</div><div class="name">Manganese</div></div>
+<div class="element transition"><span class="atomic-number">26</span><div class="symbol">Fe</div><div class="name">Iron</div></div>
+<div class="element transition"><span class="atomic-number">27</span><div class="symbol">Co</div><div class="name">Cobalt</div></div>
+<div class="element transition"><span class="atomic-number">28</span><div class="symbol">Ni</div><div class="name">Nickel</div></div>
+<div class="element transition"><span class="atomic-number">29</span><div class="symbol">Cu</div><div class="name">Copper</div></div>
+<div class="element transition"><span class="atomic-number">30</span><div class="symbol">Zn</div><div class="name">Zinc</div></div>
+<div class="element post-transition"><span class="atomic-number">31</span><div class="symbol">Ga</div><div class="name">Gallium</div></div>
+<div class="element metalloid"><span class="atomic-number">32</span><div class="symbol">Ge</div><div class="name">Germanium</div></div>
+<div class="element metalloid"><span class="atomic-number">33</span><div class="symbol">As</div><div class="name">Arsenic</div></div>
+<div class="element nonmetal"><span class="atomic-number">34</span><div class="symbol">Se</div><div class="name">Selenium</div></div>
+<div class="element halogen"><span class="atomic-number">35</span><div class="symbol">Br</div><div class="name">Bromine</div></div>
+<div class="element noble"><span class="atomic-number">36</span><div class="symbol">Kr</div><div class="name">Krypton</div></div>
+
+<!-- Row 5 -->
+<div class="element alkali"><span class="atomic-number">37</span><div class="symbol">Rb</div><div class="name">Rubidium</div></div>
+<div class="element alkaline"><span class="atomic-number">38</span><div class="symbol">Sr</div><div class="name">Strontium</div></div>
+<div class="element transition"><span class="atomic-number">39</span><div class="symbol">Y</div><div class="name">Yttrium</div></div>
+<div class="element transition"><span class="atomic-number">40</span><div class="symbol">Zr</div><div class="name">Zirconium</div></div>
+<div class="element transition"><span class="atomic-number">41</span><div class="symbol">Nb</div><div class="name">Niobium</div></div>
+<div class="element transition"><span class="atomic-number">42</span><div class="symbol">Mo</div><div class="name">Molybdenum</div></div>
+<div class="element transition"><span class="atomic-number">43</span><div class="symbol">Tc</div><div class="name">Technetium</div></div>
+<div class="element transition"><span class="atomic-number">44</span><div class="symbol">Ru</div><div class="name">Ruthenium</div></div>
+<div class="element transition"><span class="atomic-number">45</span><div class="symbol">Rh</div><div class="name">Rhodium</div></div>
+<div class="element transition"><span class="atomic-number">46</span><div class="symbol">Pd</div><div class="name">Palladium</div></div>
+<div class="element transition"><span class="atomic-number">47</span><div class="symbol">Ag</div><div class="name">Silver</div></div>
+<div class="element transition"><span class="atomic-number">48</span><div class="symbol">Cd</div><div class="name">Cadmium</div></div>
+<div class="element post-transition"><span class="atomic-number">49</span><div class="symbol">In</div><div class="name">Indium</div></div>
+<div class="element post-transition"><span class="atomic-number">50</span><div class="symbol">Sn</div><div class="name">Tin</div></div>
+<div class="element metalloid"><span class="atomic-number">51</span><div class="symbol">Sb</div><div class="name">Antimony</div></div>
+<div class="element metalloid"><span class="atomic-number">52</span><div class="symbol">Te</div><div class="name">Tellurium</div></div>
+<div class="element halogen"><span class="atomic-number">53</span><div class="symbol">I</div><div class="name">Iodine</div></div>
+<div class="element noble"><span class="atomic-number">54</span><div class="symbol">Xe</div><div class="name">Xenon</div></div>
+
+<!-- Row 6 -->
+<div class="element alkali"><span class="atomic-number">55</span><div class="symbol">Cs</div><div class="name">Cesium</div></div>
+<div class="element alkaline"><span class="atomic-number">56</span><div class="symbol">Ba</div><div class="name">Barium</div></div>
+<div class="element lanthanide"><span class="atomic-number">57-71</span><div class="symbol">*</div><div class="name">Lanthanides</div></div>
+<div class="element transition"><span class="atomic-number">72</span><div class="symbol">Hf</div><div class="name">Hafnium</div></div>
+<div class="element transition"><span class="atomic-number">73</span><div class="symbol">Ta</div><div class="name">Tantalum</div></div>
+<div class="element transition"><span class="atomic-number">74</span><div class="symbol">W</div><div class="name">Tungsten</div></div>
+<div class="element transition"><span class="atomic-number">75</span><div class="symbol">Re</div><div class="name">Rhenium</div></div>
+<div class="element transition"><span class="atomic-number">76</span><div class="symbol">Os</div><div class="name">Osmium</div></div>
+<div class="element transition"><span class="atomic-number">77</span><div class="symbol">Ir</div><div class="name">Iridium</div></div>
+<div class="element transition"><span class="atomic-number">78</span><div class="symbol">Pt</div><div class="name">Platinum</div></div>
+<div class="element transition"><span class="atomic-number">79</span><div class="symbol">Au</div><div class="name">Gold</div></div>
+<div class="element transition"><span class="atomic-number">80</span><div class="symbol">Hg</div><div class="name">Mercury</div></div>
+<div class="element post-transition"><span class="atomic-number">81</span><div class="symbol">Tl</div><div class="name">Thallium</div></div>
+<div class="element post-transition"><span class="atomic-number">82</span><div class="symbol">Pb</div><div class="name">Lead</div></div>
+<div class="element post-transition"><span class="atomic-number">83</span><div class="symbol">Bi</div><div class="name">Bismuth</div></div>
+<div class="element metalloid"><span class="atomic-number">84</span><div class="symbol">Po</div><div class="name">Polonium</div></div>
+<div class="element halogen"><span class="atomic-number">85</span><div class="symbol">At</div><div class="name">Astatine</div></div>
+<div class="element noble"><span class="atomic-number">86</span><div class="symbol">Rn</div><div class="name">Radon</div></div>
+
+<!-- Row 7 -->
+<div class="element alkali"><span class="atomic-number">87</span><div class="symbol">Fr</div><div class="name">Francium</div></div>
+<div class="element alkaline"><span class="atomic-number">88</span><div class="symbol">Ra</div><div class="name">Radium</div></div>
+<div class="element actinide"><span class="atomic-number">89-103</span><div class="symbol">**</div><div class="name">Actinides</div></div>
+<div class="element transition"><span class="atomic-number">104</span><div class="symbol">Rf</div><div class="name">Rutherfordium</div></div>
+<div class="element transition"><span class="atomic-number">105</span><div class="symbol">Db</div><div class="name">Dubnium</div></div>
+<div class="element transition"><span class="atomic-number">106</span><div class="symbol">Sg</div><div class="name">Seaborgium</div></div>
+<div class="element transition"><span class="atomic-number">107</span><div class="symbol">Bh</div><div class="name">Bohrium</div></div>
+<div class="element transition"><span class="atomic-number">108</span><div class="symbol">Hs</div><div class="name">Hassium</div></div>
+<div class="element unknown"><span class="atomic-number">109</span><div class="symbol">Mt</div><div class="name">Meitnerium</div></div>
+<div class="element unknown"><span class="atomic-number">110</span><div class="symbol">Ds</div><div class="name">Darmstadtium</div></div>
+<div class="element unknown"><span class="atomic-number">111</span><div class="symbol">Rg</div><div class="name">Roentgenium</div></div>
+<div class="element transition"><span class="atomic-number">112</span><div class="symbol">Cn</div><div class="name">Copernicium</div></div>
+<div class="element unknown"><span class="atomic-number">113</span><div class="symbol">Nh</div><div class="name">Nihonium</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+
+</div>
+</div>
+</body>
+</html>
